@@ -1,4 +1,3 @@
-# Host tests for the portable firmware (no board needed):  make test
 CC ?= gcc
 CFLAGS = -O2 -Wall -Wextra -std=c99 -D_DEFAULT_SOURCE -ICore/Inc
 PORTABLE = Core/Src/arm_task.c Core/Src/arm_sensors.c Core/Src/arm_protocol.c Core/Src/servo_loop.c
